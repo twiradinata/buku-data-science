@@ -75,7 +75,7 @@ Tabel kecil yang tercetak di buku (Experience and Salary, T-Shirt Size, Moving A
 - **Kutipan:** Bohanec, M. (1988). Car evaluation [Data set]. UCI Machine Learning Repository. https://doi.org/10.24432/C5JP48
 - **Perubahan:** file `car.data` dikonversi ke CSV dengan header `buying, maint, doors, persons, lug_boot, safety, class`.
 - **Baris:** 1.728
-- **SHA-256:** [hitung]
+- **SHA-256:** `0023b86e0dd3502aaa0e4a610ef4d8aebbba7ff40f53fa7c2f0543c68bee5114`
 
 ### Bike Sharing (day.csv)
 - **Sumber:** UCI Machine Learning Repository, https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset
