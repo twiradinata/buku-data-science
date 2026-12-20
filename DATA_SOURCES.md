@@ -94,7 +94,7 @@ Tabel kecil yang tercetak di buku (Experience and Salary, T-Shirt Size, Moving A
   - Gorman, K. B., Williams, T. D., & Fraser, W. R. (2014). Ecological sexual dimorphism and environmental variability within a community of Antarctic penguins (genus *Pygoscelis*). *PLoS ONE, 9*(3), e90081. https://doi.org/10.1371/journal.pone.0090081
 - **Perubahan:** tidak ada.
 - **Baris:** 344
-- **SHA-256:** [hitung]
+- **SHA-256:** `f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93`
 
 ### Iris
 - **Sumber:** dimuat dari scikit-learn (`load_iris`); asal UCI, https://archive.ics.uci.edu/dataset/53/iris

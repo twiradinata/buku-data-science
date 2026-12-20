@@ -1,0 +1,19 @@
+Dataset buatan penulis dalam folder data/ repositori ini dilisensikan di bawah
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+Teks lisensi lengkap: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Dataset buatan penulis:
+- online_training_employee_productivity_ordinal_200.csv
+- selling_price.csv
+- student_sleep_alertness_multi_raw.csv
+- student_sleep_alertness_multi_clean.csv
+- coffee_shop_dataset.csv
+- coffee_shop_test.csv
+- uc_cafe_daily_orders.csv
+
+Atribusi: Wiradinata, T., & Soekamto, Y. S. (2027). Dataset pendamping buku
+Data Science: From statistical foundations to machine learning deployment.
+https://github.com/twiradinata/buku-data-science
+
+Dataset pihak ketiga dalam folder data/ TIDAK tercakup oleh lisensi ini dan
+tetap mengikuti lisensi aslinya sebagaimana tercantum di DATA_SOURCES.md.
